@@ -3,10 +3,75 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Research collaboration and mentoring activities of Dr. Joy Dutta.">
+  <meta name="description" content="Master’s thesis co-supervision and student research projects with Dr. Joy Dutta.">
   <title>Joy Dutta - Supervision</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="assets/site.css">
+  <style>
+    .supervision-cohort {
+      margin-block: 1.4rem;
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+    }
+
+    .cohort-heading {
+      padding: 0.8rem 1.15rem;
+      border-radius: 9px 9px 0 0;
+      background: #f1f5f9;
+    }
+
+    .cohort-heading h3 {
+      margin: 0;
+      font-size: 1.04rem;
+      line-height: 1.5;
+    }
+
+    .cohort-heading p {
+      margin: 0.25rem 0 0;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    .student-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .student-list li {
+      display: grid;
+      grid-template-columns: minmax(0, 13rem) minmax(0, 1fr);
+      align-items: baseline;
+      gap: 0.25rem 1.15rem;
+      padding: 0.65rem 1.15rem;
+      border-top: 1px solid var(--border-light);
+      line-height: 1.55;
+      overflow-wrap: anywhere;
+    }
+
+    .student-list strong {
+      color: var(--primary-navy);
+    }
+
+    .student-list a {
+      text-underline-offset: 0.17em;
+    }
+
+    .student-list small {
+      display: block;
+      margin-top: 0.2rem;
+      color: var(--text-muted);
+      font-size: 0.83rem;
+    }
+
+    @media (max-width: 620px) {
+      .student-list li {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.15rem;
+      }
+    }
+  </style>
 </head>
 <body>
   <header><h1>Dr. Joy Dutta (Ph.D.)</h1><p>Postdoctoral Researcher | Agentic AI, Edge Intelligence, Blockchain, and Cybersecurity</p></header>
@@ -15,14 +80,65 @@
   </ul></nav>
   <main>
     <h1>Research and Graduate Scholar Engagement</h1>
-    <h2>MSc Supervision</h2>
-    <ul class="entry-list">
-      <li><strong>Three MSc students, NTNU, Norway</strong><div class="meta">Co-supervision | 2026 to 2027</div><div>AI-driven, communication-aware, and resilient multi-UAV trajectory planning, networking, and safe autonomous coordination.</div></li>
-      <li><strong>One MSc student, NTNU, Norway</strong><div class="meta">Co-supervision | 2025 to 2026</div><div>Communication-network optimization for AI-driven drone trajectory management.</div></li>
-      <li><strong>Two MSc theses, Khalifa University</strong><div class="meta">Co-supervision | 2022 to 2023</div><div>Distributed machine learning for IoT-based networks and blockchain-based data management in distributed systems.</div></li>
-    </ul>
+    <section aria-labelledby="msc-supervision">
+      <h2 id="msc-supervision">MSc Co-supervision</h2>
+
+      <section class="supervision-cohort" aria-labelledby="ntnu-2027">
+        <div class="cohort-heading">
+          <h3 id="ntnu-2027">NTNU, Norway · 2026–2027 · Ongoing</h3>
+          <p><strong>Broad research area:</strong> Communication-aware multi-UAV systems, resilient networking, and safe autonomous coordination.</p>
+        </div>
+        <ul class="student-list">
+          <li>
+            <strong>Musdafa Mohamed Dahir</strong>
+            <span>Predictive Communication-Aware Physical Parcel Handover in Multi-UAV Delivery Systems</span>
+          </li>
+          <li>
+            <strong>Bohan Xu</strong>
+            <span>UAV Parcel Relay Coordination under ETA Uncertainty</span>
+          </li>
+          <li>
+            <strong>August Karlsen</strong>
+            <span>Predictive Navigation for Maintaining UAV Downlink Availability Under Jamming</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="supervision-cohort" aria-labelledby="ntnu-2026">
+        <div class="cohort-heading">
+          <h3 id="ntnu-2026">NTNU, Norway · 2025–2026 · Completed</h3>
+          <p><strong>Broad research area:</strong> Communication-network optimization for AI-driven drone trajectory management.</p>
+        </div>
+        <ul class="student-list">
+          <li>
+            <strong>Harkirat Singh</strong>
+            <span><a href="https://nva.sikt.no/registration/01a148a946d7-b9ea52b0-8e99-4e38-90d4-bf5f3b9facbc">Optimizing Communication Networks for AI-Driven Trajectory Management of Drones</a></span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="supervision-cohort" aria-labelledby="khalifa-2023">
+        <div class="cohort-heading">
+          <h3 id="khalifa-2023">Khalifa University, UAE · 2022–2023 · Completed</h3>
+          <p><strong>Broad research area:</strong> Distributed machine learning for IoT networks and blockchain-based data management.</p>
+        </div>
+        <ul class="student-list">
+          <li>
+            <strong>Darwish Rashed AlNeyadi</strong>
+            <span><a href="https://khazna.ku.ac.ae/ws/portalfiles/portal/19097540/file">Blockchain for the Data Management in a Distributed Systems</a></span>
+          </li>
+          <li>
+            <strong>Saeed Alshaiba Alqubaisi</strong>
+            <span>
+              <a href="https://khazna.ku.ac.ae/ws/portalfiles/portal/19100439/file">Distributed Machine Learning for IoT-based Networks</a>
+              <small><a href="https://khazna.ku.ac.ae/en/studentTheses/distributed-machine-learning-for-iot-based-networks/" aria-label="Khalifa University repository record for Saeed Alshaiba Alqubaisi">Repository record</a></small>
+            </span>
+          </li>
+        </ul>
+      </section>
+    </section>
     <h2>Undergraduate Supervision</h2>
-    <p class="prose">Dr. Dutta completed supervision of sixteen undergraduate final-year projects at Netaji Subhash Engineering College, India, as an external guide and co-supervisor.</p>
+    <p class="prose">From 2016 to 2018, Dr. Dutta served as an external guide and co-supervisor for 16 undergraduate students across six final-year projects at Netaji Subhash Engineering College, India.</p>
     <h2>Collaborative Research Environment</h2>
     <ul class="entry-list">
       <li><strong>United Arab Emirates University</strong><div>Interdisciplinary work on secure and resilient intelligent transportation systems.</div></li>
